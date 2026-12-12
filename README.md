@@ -5,11 +5,13 @@
   <br><br>
 
   <a href="https://github.com/gerargram2006">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;PHP+%26+Laravel+%7C+Python+%26+Django;TypeScript+%26+React+Developer;MySQL+%26+RESTful+APIs" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=A855F7&center=true&vCenter=true&width=450&lines=Laravel;Django;React" alt="Typing SVG" />
   </a>
 
+  <h3>💻 Full-Stack Developer</h3>
+
   <p>
-    Building scalable web applications from robust backend architectures to responsive, type-safe user interfaces.
+    Building structured web applications from solid backend architectures and relational databases to modern, responsive user interfaces.
   </p>
 
   <p>
@@ -27,7 +29,7 @@
 
 <!-- Intro & Profile Picture Section -->
 <p align="center">
-  Welcome to my GitHub! I am a Full-Stack Developer passionate about designing reliable software end-to-end—connecting clean server-side logic and structured MySQL databases with modern, intuitive frontend experiences.
+  Welcome to my GitHub! I am a Full-Stack Developer focused on building reliable web systems from the ground up—combining clean server-side logic and MySQL data modeling with intuitive frontend design.
 </p>
 
 <div align="center">
@@ -43,11 +45,12 @@
 const developer = {
   name: "Gerar Rodrigo Camma Baldeon",
   role: "Full-Stack Developer",
-  currentlyWorkingWith: ["Laravel (PHP)", "Django (Python)", "MySQL", "TypeScript", "React"],
+  frameworks: ["Laravel", "Django", "React"],
+  databases: ["MySQL", "SQL"],
   focus: [
-    "End-to-End Web Applications",
-    "RESTful APIs & Relational Database Modeling",
-    "Clean, Scalable & Type-Safe Code"
+    "End-to-End Web Management Systems",
+    "MVC Architecture & Relational Database Modeling",
+    "Clean, Maintainable & Type-Safe Code"
   ],
   openTo: "Collaborations, Full-Stack projects & new opportunities"
 };
@@ -61,10 +64,10 @@ const developer = {
 
 | Category | Technologies |
 | :--- | :--- |
-| **Backend & Frameworks** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white) |
-| **Frontend & UI/UX** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
-| **Tools & Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| **Frameworks** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) |
+| **Backend & Languages** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) |
+| **Frontend & UI/UX** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
+| **Databases & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
 
 </div>
 
@@ -74,8 +77,10 @@ const developer = {
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **🏥 Patient Management Web System** | Web application for managing patient records, clinical workflows, and structured database operations. | `PHP` `MySQL` `HTML` `CSS` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-Web-de-Gesti-n-de-Pacientes-en-PHP-y-MySQL) |
-| **🎓 Academic & Grade Control System** | Full-stack web platform built with Django to manage academic records, courses, and student grade tracking. | `Python` `Django` `SQL` `HTML` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-de-Gesti-n-Acad-mica-y-Control-de-Notas-en-Python-Django-) |
+| **🎟️ Ticket Management System** | Full-stack web platform for creating, tracking, and organizing support tickets and request workflows. | `Python` `Django` `MySQL` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-tickets-django) |
+| **🧸 Toy Store Management System** | Management system designed to handle product inventory, cataloging, and store sales administration. | `PHP` `Laravel` `MySQL` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-de-Gestion-Jugueteria) |
+| **🎓 Academic & Grade Control System** | Web application built with Django to manage academic records, courses, and student grade tracking. | `Python` `Django` `SQL` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-de-Gesti-n-Acad-mica-y-Control-de-Notas-en-Python-Django-) |
+| **🏥 Patient Management Web System** | Web application for managing patient records, clinical workflows, and structured database operations. | `PHP` `MySQL` `HTML/CSS` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-Web-de-Gesti-n-de-Pacientes-en-PHP-y-MySQL) |
 
 ---
 
@@ -83,10 +88,10 @@ const developer = {
 
 | ⚙️ Backend & Data | 🎨 Frontend & UI/UX | 🧠 Engineering Practices |
 | :--- | :--- | :--- |
-| **PHP (Laravel) & Python (Django)** | **Type-Safe UI (TypeScript + React)** | **Version Control (Git & GitHub)** |
-| **MySQL Design & Query Optimization** | **Responsive Web Design** | **Clean & Modular Code** |
-| **RESTful APIs & MVC Architecture** | **UI/UX Prototyping (Figma)** | **Analytical Problem Solving** |
-| **Server-Side Logic & Routing** | **Component Architecture** | **Agile Collaboration** |
+| **Laravel (PHP) & Django (Python)** | **Component-Driven UI (React)** | **Version Control (Git & GitHub)** |
+| **MySQL Design & Query Modeling** | **Type-Safe Frontend (TypeScript)** | **Clean & Modular Code** |
+| **MVC & MTV Architectures** | **Responsive Web Design** | **Analytical Problem Solving** |
+| **CRUD & Business Logic Workflows** | **UI/UX Prototyping (Figma)** | **Agile Collaboration** |
 
 ---
 
