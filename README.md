@@ -4,32 +4,16 @@
 
   <br><br>
 
-  <a href="https://github.com/gerargram2006">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=A855F7&center=true&vCenter=true&width=450&lines=Laravel;Django;React" alt="Typing SVG" />
-  </a>
-
-  <h3>💻 Full-Stack Developer</h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Laravel;Django;React" alt="Typing SVG" />
 
   <p>
-    Building structured web applications from solid backend architectures and relational databases to modern, responsive user interfaces.
-  </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/gerar-rodrigo-camma-baldeon-18a5b23a0/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://github.com/gerargram2006">
-      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
     <img src="https://komarev.com/ghpvc/?username=gerargram2006&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile Views"/>
   </p>
 </div>
 
-<br>
-
 <!-- Intro & Profile Picture Section -->
 <p align="center">
-  Welcome to my GitHub! I am a Full-Stack Developer focused on building reliable web systems from the ground up—combining clean server-side logic and MySQL data modeling with intuitive frontend design.
+  Welcome to my GitHub! I build structured web applications from the ground up—combining clean backend architectures and MySQL data modeling with modern, responsive user interfaces.
 </p>
 
 <div align="center">
@@ -41,20 +25,14 @@
 
 ## 🚀 About Me
 
-```typescript
-const developer = {
-  name: "Gerar Rodrigo Camma Baldeon",
-  role: "Full-Stack Developer",
-  frameworks: ["Laravel", "Django", "React"],
-  databases: ["MySQL", "SQL"],
-  focus: [
-    "End-to-End Web Management Systems",
-    "MVC Architecture & Relational Database Modeling",
-    "Clean, Maintainable & Type-Safe Code"
-  ],
-  openTo: "Collaborations, Full-Stack projects & new opportunities"
-};
-```
+> *"Focused on turning real-world business workflows into clean, reliable, and well-structured web applications."*
+
+| 🎯 Focus Area | 💡 What I Bring |
+| :--- | :--- |
+| **End-to-End Web Systems** | Building complete management platforms from relational database design to interactive user interfaces. |
+| **Backend & Data Modeling** | Structuring databases in **MySQL** and implementing clean **MVC / MTV** architectures with **Laravel** and **Django**. |
+| **Modern Frontend** | Crafting responsive, component-driven, and type-safe interfaces using **React** and **TypeScript**. |
+| **Engineering Mindset** | Writing modular, readable code with solid version control habits in **Git & GitHub**. |
 
 ---
 
@@ -79,8 +57,6 @@ const developer = {
 | :--- | :--- | :--- | :--- |
 | **🎟️ Ticket Management System** | Full-stack web platform for creating, tracking, and organizing support tickets and request workflows. | `Python` `Django` `MySQL` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-tickets-django) |
 | **🧸 Toy Store Management System** | Management system designed to handle product inventory, cataloging, and store sales administration. | `PHP` `Laravel` `MySQL` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-de-Gestion-Jugueteria) |
-| **🎓 Academic & Grade Control System** | Web application built with Django to manage academic records, courses, and student grade tracking. | `Python` `Django` `SQL` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-de-Gesti-n-Acad-mica-y-Control-de-Notas-en-Python-Django-) |
-| **🏥 Patient Management Web System** | Web application for managing patient records, clinical workflows, and structured database operations. | `PHP` `MySQL` `HTML/CSS` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-Web-de-Gesti-n-de-Pacientes-en-PHP-y-MySQL) |
 
 ---
 
@@ -95,15 +71,11 @@ const developer = {
 
 ---
 
-## 📊 GitHub Activity & Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
-[![Gerar's GitHub Streak](https://streak-stats.demolab.com/?user=gerargram2006&theme=radical&hide_border=true)](https://github.com/gerargram2006)
-
-<br>
-
-[![Gerar's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=gerargram2006&theme=tokyo-night&hide_border=true)](https://github.com/gerargram2006)
+<img src="https://streak-stats.demolab.com/?user=gerargram2006&theme=radical&hide_border=true" alt="Gerar's GitHub Streak" />
 
 </div>
 
@@ -118,7 +90,6 @@ Open to collaborations, software development opportunities, and tech discussions
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gerar-rodrigo-camma-baldeon-18a5b23a0/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gerargram2006)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gerargram_2006/)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/GerarGram)
 
