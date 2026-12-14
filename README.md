@@ -55,7 +55,7 @@
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **🎟️ Ticket Management System** | Full-stack web platform for creating, tracking, and organizing support tickets and request workflows. | `Python` `Django` `MySQL` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-tickets-django) |
+| **🎟️ Ticket Management System** | Full-stack web platform for creating, tracking, and organizing support tickets and request workflows. | `Python` `Django` `SQLlite` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-tickets-django) |
 | **🧸 Toy Store Management System** | Management system designed to handle product inventory, cataloging, and store sales administration. | `PHP` `Laravel` `MySQL` | [![View Repo](https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gerargram2006/Sistema-de-Gestion-Jugueteria) |
 
 ---
